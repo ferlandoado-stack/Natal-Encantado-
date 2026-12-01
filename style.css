@@ -44,12 +44,14 @@ nav a:hover, footer a:hover {
 }
 
 .banner {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)), url("imagens/banner-natal.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)), url("imagem.jpg");
     background-size: cover;
     background-position: center;
     color: white;
     padding: 95px 8%;
 }
+
+
 
 .banner-conteudo {
     max-width: 600px;
@@ -206,19 +208,18 @@ th {
 
 .video iframe:hover{
  border: 0.5rem solid transparent;
- border-imagem:
- conic-gradient (
+ border-imagem: conic-gradient (
     from var(--angle),
     #d53e33 0deg 90deg,
     #fbb300 90deg 180deg,
     #377af5 180deg 270deg,
     #399953 270deg 360deg)  
- 
+    
     
 }
 
 .banner-contato {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)), url("imagens/presentes-contato.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)), url("imagem.jpg");
 }
 
 .contato {
@@ -317,3 +318,6 @@ footer {
         padding: 35px 6%;
     }
 }
+
+
+

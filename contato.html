@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅Natal Encantado | Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="index.html">🎄 Natal Feliz</a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="banner banner-contato">
+            <div class="banner-conteudo">
+                <p class="pequeno">Estamos aqui para você</p>
+                <h1>Entre em contato</h1>
+                <p>Envie sua mensagem. Será um prazer conversar com você!</p>
+            </div>
+        </div>
+
+        <div class="contato secao">
+            <div class="formulario">
+                <p class="etiqueta">MANDE UMA MENSAGEM</p>
+                <h2>Fale conosco</h2>
+                <form action="#" method="get">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                    <label for="idade">Sua idade</label>
+                    <input type="number" id="idade" name="idade" min="1" max="120" placeholder="Ex.: 20">
+
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option>Mensagem de Natal</option>
+                        <option>Sugestão</option>
+                        <option>Dúvida</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
